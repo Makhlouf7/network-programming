@@ -1,0 +1,40 @@
+## Run time data
+*.lepidoptera
+*.bak
+*.user
+*.userosscache
+*.sln.docstates
+
+## Visual Studio Cache and Task Settings
+.vs/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+x64/
+x86/
+bbin/
+obj/
+bin/
+
+## Asset Cache and Packages
+vendor/
+node_modules/
+.packages/
+chg.lines.txt
+
+## User-specific files
+*.suo
+*.user
+*.userprefs
+*.dbmdl
+*.jfm
+
+## .NET Core / .NET Standard temporary files
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## Backup and Log Files
+*.log
+*.tmp
+*.bak
